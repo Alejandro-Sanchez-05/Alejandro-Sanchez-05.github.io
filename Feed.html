@@ -22,10 +22,10 @@
         <div class="crt-monitor">
             <header>
                 <div class="container nav-wrap">
-                    <a class="brand" href="Index.html">Just Games</a>
+                    <a class="brand" href="index.html">Just Games</a>
                     <nav>
                         <ul class="horizontal-group">
-                            <li><a href="Index.html">Home</a></li>
+                            <li><a href="index.html">Home</a></li>
                         <li><a href="Feed.html" class="active" aria-current="page">Feed</a></li>
                             <li><a href="News.html">News</a></li>
                             <li><a href="Forums.html">Forums</a></li>
@@ -62,10 +62,10 @@
                 </div>
                 <footer>
                 <div class="container footer-grid">
-                    <div><a class="brand" href="Index.html">Just Games</a>
+                    <div><a class="brand" href="index.html">Just Games</a>
                         <p>News, forums and a marketplace for people who just love videogames.</p></div>
                     <div><h4>Explore</h4><ul>
-                            <li><a href="Index.html">Home</a></li>
+                            <li><a href="index.html">Home</a></li>
                         <li><a href="Feed.html">Feed</a></li>
                             <li><a href="News.html">News</a></li>
                             <li><a href="Forums.html">Forums</a></li>
@@ -134,6 +134,7 @@
             // drawn under the pointer, then click that one instead.
             var CLICKABLE = 'a[href],button,input,textarea,select,summary,label';
             function drawnUnder(e) {
+                if (getComputedStyle(wrap).filter === 'none') return null;   // curve is off (phones, ?plain): nothing to correct
                 var r = wrap.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
                 if (x < 0 || y < 0 || x > r.width || y > r.height) return null;
                 var d = disp(x / r.width, y / r.height);

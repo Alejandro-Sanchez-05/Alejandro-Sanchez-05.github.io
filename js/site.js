@@ -7,8 +7,8 @@
   function go(url) { location.href = url; }
 
   var HANDLERS = {
-    signin: function (v) { return API.auth.signIn(v).then(function () { go('Index.html'); }); },
-    signup: function (v) { return API.auth.signUp(v).then(function () { go('Index.html'); }); },
+    signin: function (v) { return API.auth.signIn(v).then(function () { go('index.html'); }); },
+    signup: function (v) { return API.auth.signUp(v).then(function () { go('index.html'); }); },
     post:   function (v) { return API.posts.create(v).then(function (p) { go('Thread.html?post=' + p.id); }); },
     video:  function (v) { return API.videos.create(v).then(function () { go('Videos.html'); }); },
     listing: function (v) { return API.products.create(v).then(function (p) { go('Product.html?item=' + p.id); }); }
