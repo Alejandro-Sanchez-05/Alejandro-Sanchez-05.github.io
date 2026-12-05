@@ -1,0 +1,7 @@
+:8080 {
+	root * C:/JustGames
+	encode zstd gzip
+	file_server {
+		index Index.html
+	}
+}
